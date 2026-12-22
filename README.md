@@ -1,4 +1,4 @@
-<img src="assets/pi.svg" alt="Swaying π7 made of ASCII characters" width="100%">
+<img src="assets/pi.svg" alt="π7 made of changing ASCII characters" width="100%">
 
 nothing here
 
